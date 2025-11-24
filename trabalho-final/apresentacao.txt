@@ -1,0 +1,52 @@
+
+
+📚 História da Biblioteca (UniTeca)
+
+A UniTeca é uma biblioteca universitária especializada em livros de Engenharia de Software.
+Ela surgiu para apoiar alunos da área de tecnologia, oferecendo um acervo focado em desenvolvimento, algoritmos, padrões de projeto, arquitetura de software e boas práticas de programação.
+Com o crescimento da demanda e do acervo, tornou-se necessário informatizar o controle de empréstimos e consultas.
+
+
+
+🏢 História da Empresa (UniTech)
+
+A UniTech é uma empresa voltada para o desenvolvimento de soluções em Análise e Desenvolvimento de Sistemas.
+Ela atua na criação de softwares educacionais, sistemas internos e ferramentas de apoio acadêmico.
+A empresa possui experiência com modelagem UML, orientação a objetos e desenvolvimento em Python, o que a torna responsável pelo novo sistema da biblioteca.
+
+
+
+👥 Funcionários da UniTech
+
+Matheus Infingardi – Arquiteto de Software
+
+José Roberto – Analista de Sistemas
+
+Vinicius Lopes – Desenvolvedor Backend
+
+Caio Amarante – Desenvolvedor Frontend
+
+Amanda Endo – QA / Testes
+
+Emilly – UX/UI Designer
+
+
+
+🧠 Explicação Resumida do Programa
+
+O sistema a ser desenvolvido é uma solução completa para o gerenciamento interno da UniTeca, permitindo controlar usuários, organizar o acervo e acompanhar todos os empréstimos realizados.
+O software fornecerá uma interface simples e eficiente para que alunos, professores e bibliotecários possam visualizar livros disponíveis, consultar seu histórico de empréstimos e acessar informações institucionais.
+
+
+
+⭐ Principais Funcionalidades Previstas
+
+Login com validação de usuário
+
+Listagem de livros do acervo
+
+Consulta dos empréstimos de cada usuário
+
+Visualização de informações da empresa desenvolvedora (menu Sobre)
+
+Menus diferentes para Cliente e Bibliotecário
